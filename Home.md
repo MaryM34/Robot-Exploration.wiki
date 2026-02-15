@@ -1,1 +1,1 @@
-This repository is modyfication of repository https://github.com/hasauino/rrt_exploration
+This repository is a modified version of the original project https://github.com/hasauino/rrt_exploration
